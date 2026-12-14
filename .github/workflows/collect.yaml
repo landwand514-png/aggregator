@@ -65,7 +65,7 @@ jobs:
           fi
 
       - name: Collect
-        run: python -u subscribe/collect.py --all --overwrite --skip -p 5 -captcha
+        run: python -u subscribe/collect.py --all --overwrite --skip -p 5 --skipcaptcha
 
       - name: Timestamp
         run: date
